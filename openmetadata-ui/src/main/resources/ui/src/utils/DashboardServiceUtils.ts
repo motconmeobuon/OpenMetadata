@@ -27,6 +27,7 @@ import metabaseConnection from '../jsons/connectionSchemas/connections/dashboard
 import microStrategyConnection from '../jsons/connectionSchemas/connections/dashboard/microStrategyConnection.json';
 import modeConnection from '../jsons/connectionSchemas/connections/dashboard/modeConnection.json';
 import powerBIConnection from '../jsons/connectionSchemas/connections/dashboard/powerBIConnection.json';
+import powerBIReportServerConnection from '../jsons/connectionSchemas/connections/dashboard/powerBIReportServerConnection.json';
 import qlikcloudConnection from '../jsons/connectionSchemas/connections/dashboard/qlikCloudConnection.json';
 import qliksenseConnection from '../jsons/connectionSchemas/connections/dashboard/qlikSenseConnection.json';
 import quicksightConnection from '../jsons/connectionSchemas/connections/dashboard/quickSightConnection.json';
@@ -62,6 +63,11 @@ export const getDashboardConfig = (type: DashboardServiceType) => {
     }
     case DashboardServiceType.PowerBI: {
       schema = powerBIConnection;
+
+      break;
+    }
+    case DashboardServiceType.PowerBIReportServer: {
+      schema = powerBIReportServerConnection;
 
       break;
     }

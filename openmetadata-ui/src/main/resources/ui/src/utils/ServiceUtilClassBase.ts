@@ -178,7 +178,6 @@ class ServiceUtilClassBase {
     PipelineServiceType.Matillion,
     PipelineServiceType.DataFactory,
     PipelineServiceType.Stitch,
-    DashboardServiceType.PowerBIReportServer,
     DatabaseServiceType.Ssas,
     DashboardServiceType.ThoughtSpot,
     PipelineServiceType.Ssis,
@@ -576,6 +575,9 @@ class ServiceUtilClassBase {
         return METABASE;
 
       case this.DashboardServiceTypeSmallCase.PowerBI:
+        return POWERBI;
+
+      case this.DashboardServiceTypeSmallCase.PowerBIReportServer:
         return POWERBI;
 
       case this.DashboardServiceTypeSmallCase.QuickSight:
